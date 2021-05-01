@@ -14,9 +14,9 @@ The components folder contains all the stateless/partial-state React component. 
 ## Containers 
 The containers folder is the parent of the stateless/partial-state component objects. This means that a container is usually a page(Home,Manage,Profile,etc.) which will ReactJs object from the src/components.
 
-## hoc
+## HOC
 HOC stand for higher order component. In this folder it contains the Layout object which is the menu bar. HOC are used to wrap other components. Also inside the HOC folder, there is NavItems.js file which is an array of json object. Each element would be displayed in the menu bar. Thus, each element should have a content(name that will be displayed), a path, and an Icon object.   
 
-## store 
+## Store 
 The store folder contains the folder for React-Redux.
   
