@@ -8,7 +8,7 @@ This section explains the key concepts of the pbrn-ui repository :
 * Redux
 
 ## App functionality
-So far the base features have been implemented, as requested  by the client.
+So far, the base features have been implemented; as requested  by the client.
 ### Authentication
 * The user can sign-up, which will require 2 steps authentication. An email confirmation and an administrator approval if the email does not contain a valid extension (ex:@mail.mcgill.ca)
 * The user can sign-in
